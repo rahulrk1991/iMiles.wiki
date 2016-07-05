@@ -1,6 +1,6 @@
 **QnACrunch** provides users the feature to solve Computer Science related questions of all types (MCQ/Descriptive) and of many Categories. Each question has a **difficulty rating (0 < Difficulty Rating <=10)**, and a score proportional to the rating is added to the total score of a user when he solves a question correctly.
 
-The user has to option to filter the questions from a choice of various topics using a filter search bar at the top of the page. To filter questions using category we first need to GET all the categories. We use AngularStrap [TypeAhead](http://mgcrea.github.io/angular-strap/#/typeaheads) to autocomplete on the filter search bar. The endpoint to GET all the categories is below:
+The user has an option to filter the questions from a choice of various topics using a filter search bar at the top of the page. To filter questions using category we first need to GET all the categories. We use AngularStrap [TypeAhead](http://mgcrea.github.io/angular-strap/#/typeaheads) to autocomplete on the filter search bar. The endpoint to GET all the categories is below:
 
 `question/category/all/`
 
